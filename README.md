@@ -7,13 +7,6 @@
 
 <p align="center"><img src="./h_stats.svg" width="100%" alt="GitHub Stats & Graphs" /></p>
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=diginexus29-beep&show_icons=true&hide_border=true&bg_color=0b0420&title_color=c084fc&icon_color=a78bfa&text_color=ede9fe&ring_color=a855f7" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diginexus29-beep&layout=donut&hide_border=true&bg_color=0b0420&title_color=c084fc&text_color=ede9fe" alt="Top languages" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=diginexus29-beep&bg_color=0b0420&color=c4b5fd&line=a855f7&point=ede9fe&area=true&area_color=7c3aed&hide_border=true&custom_title=Contributions%20per%20day" alt="Contribution graph" />
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=diginexus29-beep&hide_border=true&background=0b0420&ring=a855f7&fire=c084fc&currStreakLabel=c4b5fd&sideLabels=ede9fe&currStreakNum=ede9fe&sideNums=ede9fe&dates=a78bfa" alt="Streak" />
 </p>
 
