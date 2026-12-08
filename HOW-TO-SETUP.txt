@@ -1,0 +1,13 @@
+GitHub Profile README - setup (Hinglish)
+
+1. github.com par login karo (account nahi hai to Sign up karo).
+2. Upar right "+" > New repository.
+   Repository name = BILKUL aapka GitHub username (jaise username "farhinisraili" hai to repo bhi "farhinisraili").
+   Public rakho, "Add a README file" tick karo > Create repository.
+3. Repo mein "Add file" > "Upload files": is zip ki saari cheezein drag karo
+   (README.md, assets folder, .github folder). Commit changes.
+4. README.md kholo > pencil (Edit) > har jagah YOUR_USERNAME ko apne username se replace karo > Commit.
+5. Actions tab > "Neural commits" workflow > Run workflow (contribution snake banane ke liye, 1-2 min).
+6. github.com/<username> kholo - profile par purple page dikhega.
+
+Tools ki list badalni ho to assets/tools.svg ko edit karo (ya mujhe bolo).
